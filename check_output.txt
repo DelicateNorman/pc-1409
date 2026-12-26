@@ -1,0 +1,14 @@
+Exact projector entries 729
+Exact E counts Counter({'abs3': 18, 3: 7, 6: 2})
+Total, represented, obstructed grids (980, 976, 4)
+Rejected wrong shift phase (sum-zero sector)
+Rejected reversed second-setting ratio (sum-zero sector)
+Rejected wrong sign of negative probabilities (sum-zero sector)
+Rejected duplicated Fourier basis (sector identity)
+Rejected weight cap five (threshold coverage)
+NumPy 2.5.5 SciPy 1.18.1
+Born check, K residual 5.58e-15, min averaged eigenvalue -0.666666667
+Logical second moment verified. Antisymmetric largest overlap squared 0.5.
+Four-sector identity verified. False sector coefficient 1.65 rejected.
+900 filtered states checked. Largest sample TV / marginal distance 0.627886
+Independent LP feasible / infeasible [976, 4]
